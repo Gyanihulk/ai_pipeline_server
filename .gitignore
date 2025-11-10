@@ -1,0 +1,63 @@
+# -----------------------------
+# 🧠 Python & Virtual Environments
+# -----------------------------
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# -----------------------------
+# 🧱 IDE / Editor Settings
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# 📦 Dependencies
+# -----------------------------
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# -----------------------------
+# 📊 Logs / Temporary files
+# -----------------------------
+*.log
+*.tmp
+*.bak
+.DS_Store
+
+# -----------------------------
+# 🧠 Model & Data Artifacts
+# -----------------------------
+data/diagrams/
+data/models/
+data/cache/
+*.ckpt
+*.safetensors
+*.pt
+*.bin
+
+# -----------------------------
+# 🚀 Environment Configs
+# -----------------------------
+*.env
+.env.*
+.envrc
+
+# -----------------------------
+# 🧪 Jupyter / Notebooks
+# -----------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# -----------------------------
+# 🧰 OS / Misc
+# -----------------------------
+Thumbs.db

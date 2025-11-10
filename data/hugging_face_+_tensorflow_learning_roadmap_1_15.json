@@ -1,0 +1,191 @@
+[
+    {
+        "day": 1,
+        "topic": "Introduction to Hugging Face",
+        "objective": "Familiarize with the Hugging Face ecosystem.",
+        "short_description": "Explore the key features and offerings of Hugging Face, including transformers and datasets.",
+        "tools": [
+            "Hugging Face Transformers",
+            "Hugging Face Datasets"
+        ],
+        "project": "Set Up Hugging Face Environment",
+        "difficulty": "Beginner"
+    },
+    {
+        "day": 2,
+        "topic": "Getting Started with TensorFlow",
+        "objective": "Understand TensorFlow basics and installation.",
+        "short_description": "Learn to install TensorFlow and explore its basic functionalities.",
+        "tools": [
+            "TensorFlow",
+            "Python"
+        ],
+        "project": "Install TensorFlow and Run Basic Script",
+        "difficulty": "Beginner"
+    },
+    {
+        "day": 3,
+        "topic": "Text Data Processing",
+        "objective": "Learn how to preprocess text data for NLP tasks.",
+        "short_description": "Understand text tokenization, cleaning, and preparation using Hugging Face tools.",
+        "tools": [
+            "Hugging Face Tokenizers",
+            "Pandas"
+        ],
+        "project": "Text Preprocessing Pipeline",
+        "difficulty": "Intermediate"
+    },
+    {
+        "day": 4,
+        "topic": "Fine-tuning Models",
+        "objective": "Gain skills in fine-tuning pre-trained models.",
+        "short_description": "Learn how to fine-tune Hugging Face models using your own dataset.",
+        "tools": [
+            "Hugging Face Transformers",
+            "TensorFlow"
+        ],
+        "project": "Fine-tune BERT on Custom Dataset",
+        "difficulty": "Intermediate"
+    },
+    {
+        "day": 5,
+        "topic": "Model Evaluation and Deployment",
+        "objective": "Understand how to evaluate and deploy models.",
+        "short_description": "Explore techniques for model evaluation and learn to deploy models using TensorFlow Serving.",
+        "tools": [
+            "TensorFlow Serving",
+            "Flask"
+        ],
+        "project": "Deploy Fine-tuned Model as API",
+        "difficulty": "Advanced"
+    },
+    {
+        "day": 6,
+        "topic": "Transformers Overview",
+        "objective": "Understand the architecture and applications of Transformers.",
+        "short_description": "Explore the core concepts behind Transformer models, their architecture, and how they revolutionize NLP tasks.",
+        "tools": [
+            "Hugging Face Transformers",
+            "TensorFlow"
+        ],
+        "project": "Build a Simple Transformer Model",
+        "difficulty": "Intermediate"
+    },
+    {
+        "day": 7,
+        "topic": "Fine-tuning Transformers",
+        "objective": "Learn to fine-tune pre-trained models for specific tasks.",
+        "short_description": "Gain hands-on experience in fine-tuning pre-trained Transformer models using Hugging Face's library.",
+        "tools": [
+            "Hugging Face Transformers",
+            "TensorFlow",
+            "Datasets"
+        ],
+        "project": "Fine-tune BERT for Sentiment Analysis",
+        "difficulty": "Intermediate"
+    },
+    {
+        "day": 8,
+        "topic": "Model Evaluation and Metrics",
+        "objective": "Learn to evaluate model performance using relevant metrics.",
+        "short_description": "Understand various evaluation metrics for NLP tasks and how to implement them in TensorFlow.",
+        "tools": [
+            "Hugging Face Transformers",
+            "TensorFlow",
+            "Scikit-learn"
+        ],
+        "project": "Evaluate Fine-tuned Model on Test Data",
+        "difficulty": "Intermediate"
+    },
+    {
+        "day": 9,
+        "topic": "Deploying Models with Hugging Face",
+        "objective": "Understand how to deploy models using Hugging Face's Inference API.",
+        "short_description": "Learn the steps to deploy your fine-tuned models using Hugging Face's infrastructure for real-time inference.",
+        "tools": [
+            "Hugging Face Model Hub",
+            "Flask",
+            "TensorFlow"
+        ],
+        "project": "Deploy Sentiment Analysis Model with API",
+        "difficulty": "Advanced"
+    },
+    {
+        "day": 10,
+        "topic": "End-to-End Project",
+        "objective": "Combine learned skills in a comprehensive project.",
+        "short_description": "Implement an end-to-end NLP project that includes data preprocessing, model training, evaluation, and deployment.",
+        "tools": [
+            "Hugging Face Transformers",
+            "TensorFlow",
+            "Flask"
+        ],
+        "project": "Build an NLP Web Application",
+        "difficulty": "Advanced"
+    },
+    {
+        "day": 11,
+        "topic": "Fine-Tuning Transformers",
+        "objective": "Learn how to fine-tune pre-trained transformer models.",
+        "short_description": "Understand the process of adapting pre-trained models for specific tasks using Hugging Face's Transformers library.",
+        "tools": [
+            "Hugging Face Transformers",
+            "TensorFlow",
+            "Google Colab"
+        ],
+        "project": "Fine-Tune BERT for Sentiment Analysis",
+        "difficulty": "Intermediate"
+    },
+    {
+        "day": 12,
+        "topic": "Model Evaluation Metrics",
+        "objective": "Understand key evaluation metrics for NLP models.",
+        "short_description": "Learn about precision, recall, F1 score, and their importance in evaluating model performance.",
+        "tools": [
+            "Scikit-learn",
+            "Hugging Face Datasets",
+            "TensorFlow"
+        ],
+        "project": "Evaluate Your Fine-Tuned Model",
+        "difficulty": "Intermediate"
+    },
+    {
+        "day": 13,
+        "topic": "Deploying Models with TensorFlow Serving",
+        "objective": "Learn how to deploy TensorFlow models using TensorFlow Serving.",
+        "short_description": "Understand the steps involved in serving a trained TensorFlow model for inference.",
+        "tools": [
+            "TensorFlow Serving",
+            "Docker",
+            "Kubernetes"
+        ],
+        "project": "Deploy a Sentiment Analysis Model",
+        "difficulty": "Advanced"
+    },
+    {
+        "day": 14,
+        "topic": "Using Hugging Face Hub",
+        "objective": "Explore how to share and utilize models from Hugging Face Hub.",
+        "short_description": "Learn how to upload, download, and manage models in the Hugging Face Hub.",
+        "tools": [
+            "Hugging Face Hub",
+            "Git LFS",
+            "Hugging Face Transformers"
+        ],
+        "project": "Upload Your Fine-Tuned Model",
+        "difficulty": "Intermediate"
+    },
+    {
+        "day": 15,
+        "topic": "Building Custom Pipelines",
+        "objective": "Create custom NLP pipelines using Hugging Face Transformers.",
+        "short_description": "Understand how to construct and customize data processing and model inference pipelines.",
+        "tools": [
+            "Hugging Face Transformers",
+            "TensorFlow",
+            "Streamlit"
+        ],
+        "project": "Develop a Custom NLP Pipeline",
+        "difficulty": "Advanced"
+    }
+]
