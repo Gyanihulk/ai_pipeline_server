@@ -63,11 +63,25 @@ def get_day(plan_id: str, day_number: int):
     return day
 
 
-def save_notes(plan_id: str, day_number: int, topic: str, details: dict, diagram_url: str = None):
+def save_notes(
+    plan_id: str,
+    day_number: int,
+    topic: str,
+    details: dict,
+    images: list = None,
+    visual_prompt: str = None,
+    linkedin_post: str = None
+):
     """
-    Save daily generated notes (and image URL) for a given plan/day.
-    If a note for that day already exists, it updates it.
+    Save daily notes with:
+    - details
+    - multiple images
+    - visual prompt
+    - linkedin post
+    
+    Updates existing record if exists, inserts new one otherwise.
     """
+
     collection = db["notes"]
 
     note_doc = {
@@ -75,21 +89,32 @@ def save_notes(plan_id: str, day_number: int, topic: str, details: dict, diagram
         "day": day_number,
         "topic": topic,
         "details": details,
-        "diagram_url": diagram_url,
-        "created_at": datetime.utcnow(),
+        "images": images or [],              # ⚡ List of image URLs/paths
+        "visual_prompt": visual_prompt,      # ⚡ Short GPT-generated visual concept
+        "linkedin_post": linkedin_post,      # ⚡ Full auto-generated LinkedIn post
         "updated_at": datetime.utcnow(),
     }
 
-    # If existing, update it instead of duplicating
+    # 🔍 Check if note exists
     existing = collection.find_one({"plan_id": plan_id, "day": day_number})
+
     if existing:
+        # Keep original created_at
+        note_doc["created_at"] = existing.get("created_at", datetime.utcnow())
+
+        # Update DB
         collection.update_one(
             {"_id": existing["_id"]},
             {"$set": note_doc}
         )
+
         print(f"📝 Updated notes for day {day_number} of plan {plan_id}")
         return existing["_id"]
+
     else:
+        # New document → create both timestamps
+        note_doc["created_at"] = datetime.utcnow()
+
         result = collection.insert_one(note_doc)
         print(f"✅ Saved notes for day {day_number} of plan {plan_id}")
         return result.inserted_id
